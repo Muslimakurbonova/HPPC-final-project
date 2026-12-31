@@ -1,0 +1,14 @@
+name: arxiv-text-analytics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - pytest
+  - mpich
+  - mpi4py
+  - pip:
+      - -e .

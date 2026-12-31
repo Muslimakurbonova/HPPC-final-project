@@ -1,0 +1,16 @@
+platform,experiment,method,workers,records,repeat,seconds,speedup_vs_serial,efficiency
+colab,strong,serial,1,10000,1,2.725127,1.0,1.0
+colab,strong,serial,1,10000,2,3.199913,1.0,1.0
+colab,strong,serial,1,10000,3,4.037033,1.0,1.0
+colab,strong,multiprocessing,1,10000,1,4.495809,0.7118,0.7118
+colab,strong,multiprocessing,1,10000,2,4.433556,0.7217,0.7217
+colab,strong,multiprocessing,1,10000,3,6.38654,0.501,0.501
+colab,strong,multiprocessing,2,10000,1,4.331643,0.7387,0.3694
+colab,strong,multiprocessing,2,10000,2,4.334378,0.7383,0.3691
+colab,strong,multiprocessing,2,10000,3,6.390587,0.5007,0.2504
+colab,strong,mpi,1,10000,1,4.260439,0.7511,0.7511
+colab,strong,mpi,1,10000,2,4.257907,0.7515,0.7515
+colab,strong,mpi,1,10000,3,5.940257,0.5387,0.5387
+colab,strong,mpi,2,10000,1,4.69382,0.6817,0.3409
+colab,strong,mpi,2,10000,2,4.584336,0.698,0.349
+colab,strong,mpi,2,10000,3,5.999496,0.5334,0.2667

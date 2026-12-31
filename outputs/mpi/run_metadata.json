@@ -1,0 +1,16 @@
+{
+  "method": "mpi",
+  "workers": 2,
+  "elapsed_seconds": 3.555101,
+  "records_read": 20000,
+  "records_with_usable_abstract": 20000,
+  "fields": 131,
+  "years": [
+    2007
+  ],
+  "tfidf_sample_documents": 4000,
+  "tfidf_requested_sample_documents": 4000,
+  "tokenization": "lowercase alphabetic/alphanumeric tokens; custom English stop-word removal",
+  "year_definition": "first version creation year; update_date fallback",
+  "growth_definition": "normalized token frequency per million; latest 3 available years vs previous 3; support floor 8 counts"
+}

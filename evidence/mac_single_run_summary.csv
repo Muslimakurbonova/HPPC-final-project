@@ -1,0 +1,4 @@
+platform,method,workers,records,elapsed_seconds,repeats,evidence,speedup_vs_serial,parallel_efficiency
+MacBook Air,serial,1,20000,1.804,1,Terminal output screenshot; 2026-12-31,1.0,1.0
+MacBook Air,multiprocessing,2,20000,2.198,1,Terminal output screenshot; 2026-12-31,0.8207,0.4104
+MacBook Air,mpi,2,20000,3.555,1,Terminal output screenshot; 2026-12-31,0.5075,0.2537

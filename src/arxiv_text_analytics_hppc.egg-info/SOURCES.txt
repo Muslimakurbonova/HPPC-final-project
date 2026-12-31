@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/arxiv_text_analytics_hppc.egg-info/PKG-INFO
+src/arxiv_text_analytics_hppc.egg-info/SOURCES.txt
+src/arxiv_text_analytics_hppc.egg-info/dependency_links.txt
+src/arxiv_text_analytics_hppc.egg-info/requires.txt
+src/arxiv_text_analytics_hppc.egg-info/top_level.txt
+src/textanalytics/__init__.py
+src/textanalytics/bench_worker.py
+src/textanalytics/benchmark.py
+src/textanalytics/cli.py
+src/textanalytics/core.py
+src/textanalytics/outputs.py
+tests/test_cli.py
+tests/test_core.py

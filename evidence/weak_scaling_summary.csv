@@ -1,0 +1,5 @@
+platform,method,workers,records,records_per_worker,median_seconds,weak_efficiency_vs_first_mp_run
+colab,mpi,1,5000,5000.0,2.824336,0.8415
+colab,mpi,2,10000,5000.0,4.88782,0.4862
+colab,multiprocessing,1,5000,5000.0,2.37664,1.0
+colab,multiprocessing,2,10000,5000.0,4.287921,0.5543
